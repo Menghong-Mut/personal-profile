@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mut Menghong - Personal Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="top-bar">
+        <span id="greeting-text" class="greeting-badge">Welcome</span>
+        <button type="button" id="theme-toggle">🌙 Dark Mode</button>
+    </div>
+
+    <header class="profile-header">
+        <img src="picture.jpg" alt="Mut Menghong Photo" class="profile-img">
+        <div class="profile-info">
+            <h1>Mut Menghong</h1>
+            <p class="profile-meta"><strong>Sex:</strong> Male &nbsp;|&nbsp; <strong>Major:</strong> Computer Science (Year 2)</p>
+            <p class="profile-meta"><strong>Focus:</strong> Web Development (HTML, CSS, JavaScript) &amp; C/C++ Fundamentals</p>
+        </div>
+    </header>
+
+    <div class="grid-two-col">
+        <section class="card-box no-margin-bottom">
+            <h2>Short Bio</h2>
+            <p>
+                2nd-year Computer Science student at the Royal University of Phnom Penh. Built programming
+                foundations with C &amp; C++, and currently practicing HTML, CSS, and JavaScript through mini
+                projects. Seeking a web development internship to contribute and grow on real-world teams.
+            </p>
+        </section>
+
+        <section class="card-box no-margin-bottom">
+            <h2>Interests &amp; Passions</h2>
+            <ul>
+                <li><strong>Web Development:</strong> Building clean and responsive layouts</li>
+                <li><strong>Problem Solving:</strong> Practicing logic and coding challenges</li>
+                <li><strong>Building Projects:</strong> Creating practical mini side-projects</li>
+                <li><strong>Tech Exploration:</strong> Learning modern tools and workflows</li>
+            </ul>
+        </section>
+    </div>
+
+    <section class="card-box">
+        <div class="filter-row">
+            <h2 class="no-margin">Skills &amp; Tech Stack</h2>
+            <div>
+                <label for="skill-filter" class="inline-label">Filter:</label>
+                <select id="skill-filter" onchange="filterSkills()">
+                    <option value="all">All Skills</option>
+                    <option value="tech">Technical &amp; Tools</option>
+                    <option value="soft">Soft Skills</option>
+                </select>
+            </div>
+        </div>
+        <ul id="skills-list" class="skill-tags"></ul>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Year</th>
+                    <th>School / Degree</th>
+                    <th>Details</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2025 - Present</td>
+                    <td><strong>Bachelor of Computer Science</strong><br>Royal University of Phnom Penh (RUPP)</td>
+                    <td>Studying programming fundamentals, algorithms, and web development basics.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Project</th>
+                    <th>Tools</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Personal Profile Page</strong></td>
+                    <td>HTML, CSS, JavaScript</td>
+                    <td>Responsive portfolio webpage with interactive skill filtering, dark/light mode, and contact form validation.</td>
+                </tr>
+                <tr>
+                    <td>
+                        <strong>C Data Structures &amp; Memory</strong><br>
+                    </td>
+                    <td>C (Pointers, Structs, malloc/free)</td>
+                    <td>Implemented singly linked list operations using double pointers and dynamic memory allocation.</td>
+                </tr>
+                <tr>
+                    <td><strong>Student Management System</strong></td>
+                    <td>C++</td>
+                    <td>Console-based application practicing structured logic, data handling, and student record management.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="card-box">
+        <h2>Get In Touch</h2>
+        <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Internship or project inquiry" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Write your message (at least 10 characters)..." required></textarea>
+
+            <button type="submit">Send Message</button>
+            <p id="form-status"></p>
+        </form>
+    </section>
+
+    <footer>
+        <h2>Connect With Me</h2>
+        <div class="social-btn-group">
+            <a href="https://github.com/Menghong-Mut" target="_blank" rel="noopener noreferrer" class="social-btn">GitHub</a>
+            <a href="mailto:menghong230807@gmail.com" class="social-btn">Email</a>
+            <a href="https://t.me/Hong2007" target="_blank" rel="noopener noreferrer" class="social-btn">Telegram</a>
+        </div>
+    </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
